@@ -9,9 +9,9 @@ O usuário realizará o login no sistema, informando o seu e-mail e senha previa
 O usuário poderá recuperar a sua senha de acesso, informando o e-mail vinculado a sua conta, e o sistema irá enviar um link para alterar a sua senha através de uma mensagem eletrônica enviada para o e-mail cadastrado.     
 
 ### RNG003 - Dados do Perfil do Usuário ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
-O usuário, ao se cadastrar, irá informar o seu e-mail, senha, nome completo, telefone celular e endereço. Sendo editáveis apenas os campos de telefone, endereço, nome e senha.     
+O usuário, ao se cadastrar, irá informar o seu e-mail, senha, nome completo, telefone celular e endereço.      
 
-### RNG004 - Verificar E-mail do usuário     
+### RNG004 - Verificar E-mail do usuário ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
 O sistema irá verificar se o e-mail informado pelo usuário é válido, ou seja, se possui "@" e ".xxx".
 
 ### RNG005 - Gerenciar as listas de cartas ([Cdu003](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu003_-_Gerenciar_Lista_de_Cartas))    
@@ -47,8 +47,14 @@ O administrador poderá buscar o usuário informando o nome ou e-mail.
 ### RNG015 - Erro de Conexão     
 O usuário receberá uma mensagem informando sobre a falha de conexão com o bando de dados.     
 
-### RNG016 - Dados Incorretos     
+### RNG016 - Dados Incorretos ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
 O usuário recebe uma mensagem informando que os dados informados estão incorretos.     
+
+### RNG017 - Dados Editáveis ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))   
+Os campos que o usuário poderá editar serão os campos de telefone, endereço, nome e senha.     
+
+### RNG018 - Telefone Celular ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
+O número de telefone celular terá como padrão 12 dígitos, e sua mascará será (exemplo) (051)98765-4321.     
 
 ## 2. Mensagens     
 
