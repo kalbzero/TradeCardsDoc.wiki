@@ -25,7 +25,7 @@ Desativar conta de usuários que não respeitam as regras do sistema.
 
 
 ### Time de Desenvolvimento     
-1. Nome: Edward Ramos     
+1. **Nome**: Edward Ramos     
 * **Descrição**: Aluno da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017.    
 
 * **Responsabilidade**: Será responsável pela execução da análise, elaboração da documentação, pelo desenvolvimento, pela realização de testes, pela implementação e pela correção de falhas do sistema.           
