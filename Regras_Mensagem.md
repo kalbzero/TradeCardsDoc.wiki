@@ -2,100 +2,52 @@
 
 ## 1. Regras de Negócio     
 
-### RNG001 - Autenticação no Sistema ([Cdu001](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu001_-_Fazer_Login))    
-O usuário realizará o login no sistema, informando o seu e-mail e senha previamente cadastrados.
+### RNG001 - Gerenciar cartas     
+Apenas o administrador poderá ter acesso a página de gerenciar as cartas do sistema.     
 
-### RNG002 - Recuperar Senha ([Cdu001](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu001_-_Fazer_Login))    
-O usuário poderá recuperar a sua senha de acesso, informando o e-mail vinculado a sua conta, e o sistema irá enviar um link para alterar a sua senha através de uma mensagem eletrônica enviada para o e-mail cadastrado.     
+### RNG002 - Buscar uma carta     
+O administrador informará o nome da carta como critério de busca.     
 
-### RNG003 - Dados do Perfil do Usuário ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
-O usuário, ao se cadastrar, irá informar o seu e-mail, senha, nome completo, telefone celular e endereço.      
+### RNG003 - Busca retorna nenhuma carta     
+Se não tiver nenhuma carta relacionada ao critério de busca, então o sistema retorna nenhum dado na lista.     
 
-### RNG004 - Verificar E-mail do usuário ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
-O sistema irá verificar se o e-mail informado pelo usuário é válido, ou seja, se possui "@" e ".xxx".
+### RNG004 - Campos editáveis das cartas     
+O administrador poderá editar nas cartas os campos de nome e edição.     
 
-### RNG005 - Gerenciar as listas de cartas ([Cdu003](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu003_-_Gerenciar_Lista_de_Cartas))    
-O usuário poderá acresentar e remover cartas da suas duas listas, a lista de desejos (_WantList_) e alista de que cartas que possui (_HaveList_).     
+### RNG005 - Campos não estão em branco     
+O sistema irá verificar se os campos de nome e edição não estão em branco.     
 
-### RNG006 - Buscar carta ([Cdu003](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu003_-_Gerenciar_Lista_de_Cartas)) ([Cdu004](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu004_-_Negociar_Cartas)) ([Cdu007](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu007_-_Gerenciar_Cartas))   
-O usuário poderá buscar por uma carta, informando o nome da mesma.     
+### RNG006 - Confirmação para deletar carta     
+O sistema irá requirir uma confirmação se o administrador deseja realmente deletar a carta selecionada.     
 
-### RNG007 - Listar cartas de outros usuários ([Cdu004](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu004_-_Negociar_Cartas))    
-Quando o usuário buscar uma carta para negociar, o sistema irá listar todos os usuários do sistema que possuem aquela carta pesquisada para troca. Nessa lista, aparecerá o nome da carta e o nome do usuário que a possui.     
+### RNG007 - Criar carta     
+O administrador irá informar os campos de nome, edição, se é foil e se é arte alterada.     
 
-### RNG008 - Negociação das cartas ([Cdu004](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu004_-_Negociar_Cartas))    
-O usuário entrará em contato com o outro usuário que tem a carta para troca, seja através do número de telefone informado no perfil do usuário ou pelo mensagem dentro do sistema.     
+### RNG008 - Gerenciar cartas     
+Apenas o administrador poderá ter acesso a página de gerenciar as cartas do sistema.     
 
-### RNG009 - Gerar Relatórios ([Cdu005](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu005_-_Gerar_Relat%C3%B3rio))    
-O administrador poderá gerar dois tipos de relatórios, o de cartas e o de usuários.     
+### RNG009 - Verificar dados informados     
+O sistema irá requirir uma confirmação se os dados estão corretos ao administrador e se deseja realmente adicionar a carta no sistema.     
 
-### RNG010 - Exportar PDF ([Cdu005](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu005_-_Gerar_Relat%C3%B3rio))    
-O administrador poderá exportar os relatórios gerados pelos sistema no formato PDF.     
-
-### RNG011 - Desativar conta de usuário ([Cdu006](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu006_-_Desativar_Conta_de_Usuario))    
-O administrador poderá desativar uma conta de usuário pelos seguintes motivos: Tempo de inatividade, fraude em negociações, por usar linguagem vulgar ao falar com um administrador ou outro usuário, ou por usar o sistema para outras finalidades que não seja a troca de cartas.     
-
-### RNG012 - Conta desativada ([Cdu006](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu006_-_Desativar_Conta_de_Usuario))    
-Quando o administrador desativar uma conta, o usuário receberá uma mensagem no seu e-mail, informando o motivo do banimento, e ficará sem acesso ao sistema.     
-
-### RNG013 - Gerenciar cartas no sistema ([Cdu007](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu007_-_Gerenciar_Cartas))    
-O administrador poderá acrescentar, remover, editar e visualizar as cartas do sistema.
-
-### RNG014 - Buscar Usuário ([Cdu006](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu006_-_Desativar_Conta_de_Usuario))     
-O administrador poderá buscar o usuário informando o nome ou e-mail.
-
-### RNG015 - Erro de Conexão     
-O usuário receberá uma mensagem informando sobre a falha de conexão com o bando de dados.     
-
-### RNG016 - Dados Incorretos ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
-O usuário recebe uma mensagem informando que os dados informados estão incorretos.     
-
-### RNG017 - Dados Editáveis ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))   
-Os campos que o usuário poderá editar serão os campos de telefone, endereço, nome e senha.     
-
-### RNG018 - Telefone Celular ([Cdu002](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu002_-_Editar_Perfil))    
-O número de telefone celular terá como padrão 12 dígitos, e sua mascará será (exemplo) (051)98765-4321.     
+### RNG010 - Verificar se carta existe no sistema     
+O sistema verifica se os dados infomrados da carta já existem em outra na carta do sistema, se existir retorna uma mensagem informando o administrador.     
 
 ## 2. Mensagens     
 
 ### MSG001:     
 Dados incorretos. (**Notificação**)     
 
-### MSG002:     
-Um e-mail foi enviado para a sua conta com um link para alterar a sua senha. (**Notificação**)     
-
-### MSG003:     
-Não foi encontrado o e-mail informado no sistema. (**Notificação**)     
-
-### MSG004:     
-Falha na conexão com o Banco de Dados. Tente novamente mais tarde ou verifique a sua conexão com a internet. (**Erro**)     
-
-### MSG005:     
-Os dados do seu perfil foram salvos no sistema. (**Notificação**)     
-
-### MSG006:      
-A sua lista de cartas foi atualizada. (**Notificação**)     
-
-### MSG007:     
-Relatório foi exportado para PDF. (**Notificação**)    
-
-### MSG008:     
-Tem certeza que deseja desativar essa conta? (**Alerta**)    
-
-### MSG009:     
-A conta foi desativada com sucesso. (**Notificação**)    
-
-### MSG010:
+### MSG001:
 A carta foi adicionada no sistema. (**Notificação**)        
 
-### MSG011:    
+### MSG002:    
 A carta foi atualizada com sucesso. (**Notificação**)        
 
-### MSG012:     
+### MSG003:     
 A carta foi removida do sistema.(**Notificação**)    
 
-### MSG013:     
+### MSG004:     
 Tem certeza que deseja remover essa carta do sistema? (**Alerta**)    
 
-### MSG014:     
+### MSG005:     
 A carta informada já existe no sistema. (**Notificação**)    
