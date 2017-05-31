@@ -14,28 +14,25 @@ Se não tiver nenhuma carta relacionada ao critério de busca, então o sistema 
 ### RNG004 - Campos editáveis das cartas     
 O administrador poderá editar os campos de nome e edição.     
 
-### RNG005 - Campos em branco     
+### RNG005 - Campos em branco ([MSG008](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg008))    
 O sistema irá verificar se os campos de nome e edição não estão em branco, se estiverem, retornam uma mensagem ao administrador.     
 
-### RNG006 - Confirmação para deletar a carta     
+### RNG006 - Confirmação para deletar a carta ([MSG004](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg004))    
 O sistema irá requirir uma confirmação se o administrador deseja realmente deletar a carta selecionada.     
 
 ### RNG007 - Criar carta     
 O administrador irá informar os campos de nome, edição, se é foil e se é arte alterada.     
 
-### RNG008 - Limite de caracteres dos dados     
+### RNG008 - Limite de caracteres dos dados ([MSG006](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg006))    
 O sistema irá verificar se o nome da carta não possui mais de 30 caracters, e se a edição não possui mais de 20 caracteres.     
 
-### RNG009 - Verificar dados informados     
-O sistema irá requirir uma confirmação se os dados estão corretos ao administrador e se deseja realmente adicionar a carta no sistema.     
+### RNG009 - Verificar dados informados ([MSG007](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg007))    
+O sistema irá requirir uma confirmação se os dados estão corretos ao administrador e se deseja realmente criar a carta no sistema.     
 
-### RNG010 - Verificar se carta existe no sistema     
+### RNG010 - Verificar se a carta existe no sistema ([MSG005](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg005))    
 O sistema verifica se os dados informados da carta já existem em outra carta no sistema, se existir retorna uma mensagem informando o administrador da duplicidade.     
 
 ## 2. Mensagens     
-
-### MSG001:     
-Dados incorretos. (**Notificação**)     
 
 ### MSG001:
 A carta foi adicionada no sistema. (**Notificação**)        
@@ -51,3 +48,12 @@ Tem certeza que deseja remover essa carta do sistema? (**Alerta**)
 
 ### MSG005:     
 A carta informada já existe no sistema. (**Notificação**)    
+
+### MSG006:     
+Limite de dados, nome(30) e edição(20). (**Notificação**)     
+
+### MSG007:     
+Os dados estão corretos? Tem certeza que quer adicionar essa carta?. (**Alerta**)
+
+### MSG008:     
+Os campos nome e edição não podem ficar em branco. (**Notificação**)     
