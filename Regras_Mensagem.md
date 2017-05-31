@@ -23,8 +23,8 @@ O sistema irá requirir uma confirmação se o administrador deseja realmente de
 ### RNG007 - Criar carta     
 O administrador irá informar os campos de nome, edição, se é foil e se é arte alterada.     
 
-### RNG008 - Limite de caracteres dos dos dados     
-O sistema irá verificar se o nome da carta ãno possui mais de 30 caracters, e se a edição não possui mais de 20 caracteres.     
+### RNG008 - Limite de caracteres dos dados     
+O sistema irá verificar se o nome da carta não possui mais de 30 caracters, e se a edição não possui mais de 20 caracteres.     
 
 ### RNG009 - Verificar dados informados     
 O sistema irá requirir uma confirmação se os dados estão corretos ao administrador e se deseja realmente adicionar a carta no sistema.     
