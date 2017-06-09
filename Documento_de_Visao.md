@@ -24,7 +24,7 @@ Fornecer informações pessoais para que possa entrar em contato com o mesmo.
 Desativar conta de usuários que não respeitam as regras do sistema.     
 
 
-### Time de Desenvolvimento     
+### Time de Desenvolvimento (Fornecedor)     
 1. **Nome**: Edward Ramos     
 * **Descrição**: Aluno da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017.    
 
