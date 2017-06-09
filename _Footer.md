@@ -1,0 +1,1 @@
+![IFRS Canoas Logo](https://github.com/kalbzero/TradeCardsDoc/blob/master/src/main/resources/static/img/IFRSCanoasLogo.png)
