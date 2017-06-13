@@ -47,4 +47,4 @@
 ![Relatorio Usuarios](https://github.com/kalbzero/TradeCards/blob/master/src/main/resources/static/prototype/img/example/generateReportUsers.png)     
 
 ## IV015     
-![Menu Lateral](https://github.com/kalbzero/TradeCards/blob/master/src/main/resources/static/prototype/img/example/sidebar.png)     
+![Menu Lateral](https://github.com/kalbzero/TradeCardsDoc/blob/master/src/main/resources/static/img/example/sidebar.png)     
