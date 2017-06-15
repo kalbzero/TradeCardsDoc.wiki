@@ -11,8 +11,8 @@
 ## Especificação dos Casos de Uso     
 * CdU001 - Fazer Login     
 * CdU002 - Editar Perfil     
-* CdU003 - Gerenciar Lista de Cartas     
+* [CdU003 - Gerenciar Lista de Cartas (Sprint 5)](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu003_-_Gerenciar_Lista_de_Cartas)    
 * CdU004 - Negociar Cartas     
 * CdU005 - Gerar Relatório     
 * CdU006 - Desativar Conta de Usuário          
-* [CdU007 - Gerenciar Cartas](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu007_-_Gerenciar_Cartas)     
+* [CdU007 - Gerenciar Cartas (Sprint 4)](https://github.com/kalbzero/TradeCardsDoc/wiki/Cdu007_-_Gerenciar_Cartas)     
