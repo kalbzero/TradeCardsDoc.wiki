@@ -28,7 +28,7 @@
 ## IV008 [Cartas que Quero](https://tradecards.herokuapp.com/prototype/wantList.html)
 ![Cartas Que Quero](https://github.com/kalbzero/TradeCards/blob/master/src/main/resources/static/prototype/img/example/wantList.png)     
 
-## IV009 [Buscar Carta - Heroku](https://tradecards.herokuapp.com/prototype/searchCard.html)
+## IV009 [Negociar Carta - Heroku](https://tradecards.herokuapp.com/prototype/searchCard.html)
 ![Buscar Carta](https://github.com/kalbzero/TradeCards/blob/master/src/main/resources/static/prototype/img/example/searchCard.png)     
 
 ## IV010 [Gerenciar Cartas - Heroku](https://tradecards.herokuapp.com/prototype/manageCards.html)
