@@ -12,7 +12,7 @@ O propósito deste documento é coletar, analisar e definir as necessidades de a
 ## 3. Definição das partes interessadas     
 ### Cliente     
 1. **Nome**: Usuário     
-* **Descrição**: Um jogador de MTG cadastrado no sistema web.    
+* **Descrição**: Um jogador de MTG (_Magic:the Gathering_) cadastrado no sistema web.    
 
 * **Responsabilidade**: Realizar a troca de cartas com outros usuários.     
 Fornecer informações pessoais para que possa entrar em contato com o mesmo.     
