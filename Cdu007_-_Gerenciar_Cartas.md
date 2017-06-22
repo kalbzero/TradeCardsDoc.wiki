@@ -21,7 +21,7 @@ P8. O caso de uso se encerra.
 ## Fluxos Alternativos    
 
 ### A1 Editar uma carta     
-A1.1. Após P6, o administrador seleciona a carta que deseja editar.([IV010](https://github.com/kalbzero/TradeCardsDoc/wiki/Prototipo#iv010-gerenciar-cartas---heroku))          
+A1.1. Após 3.4, o administrador seleciona a carta que deseja editar.([IV010](https://github.com/kalbzero/TradeCardsDoc/wiki/Prototipo#iv010-gerenciar-cartas---heroku))          
 A1.2. O sistema libera os campos da carta para a edição.([RNG004](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#rng004---campos-edit%C3%A1veis-das-cartas))     
 A1.3. O administrador edita os dados da carta.    
 A1.4. O sistema verifica os dados informados.([RNG005](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#rng005---campos-n%C3%A3o-est%C3%A3o-em-branco))([RNG008](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#rng008---limite-de-caracteres-dos-dados))([RNG010](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#rng010---verificar-se-carta-existe-no-sistema))([MSG005](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg005))([MSG006](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg006))([MSG008](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg008))     
@@ -29,7 +29,7 @@ A1.5. O sistema informa ao administrador que os dados foram salvos. ([MSG002](ht
 A1.6. O Caso de uso se encerra.
 
 ### A2 Deletar uma carta
-A2.1. Após P6, o administrador seleciona a carta que deseja deletar.([IV010](https://github.com/kalbzero/TradeCardsDoc/wiki/Prototipo#iv010-gerenciar-cartas---heroku))     
+A2.1. Após 3.4, o administrador seleciona a carta que deseja deletar.([IV010](https://github.com/kalbzero/TradeCardsDoc/wiki/Prototipo#iv010-gerenciar-cartas---heroku))     
 A2.2. O sistema solicita a confirmação do administrador para deletar a carta selecionada.([RNG006](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#rng006---confirma%C3%A7%C3%A3o-para-deletar-carta))     
 A2.3. O administrador confirma a exclusão da carta do sistema.     
 A2.4. O sistema deleta a carta do banco de dados. ([MSG003](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg003))([MSG004](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg004))    
