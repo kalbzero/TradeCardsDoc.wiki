@@ -15,3 +15,6 @@
 
 ### 5. Diagrama de Atividade - Criar Carta(Call Behavior Action)     
 ![CreateCard](https://github.com/kalbzero/TradeCardsDoc/blob/master/docs/img/CriarCarta.png)     
+
+### 6. Diagrama de Sequência     
+![SequenceDiagram](https://github.com/kalbzero/TradeCardsDoc/blob/master/docs/img/SequenceDiagramTradeCards.png)
