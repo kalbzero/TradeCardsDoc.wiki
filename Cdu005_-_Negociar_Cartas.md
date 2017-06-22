@@ -9,15 +9,17 @@
 
 
 ## Fluxo Principal de Eventos     
-P1.      
-P2.      
-P3.      
-P4.      
-P5.       
-P6.       
-P7.      
-P8. O caso de uso se encerra.     
+P1. O usuário solicita buscar uma carta para negociação no sistema.     
+P2. O sistema exibe a página para buscar a carta para negociação.    
+P3. O usuário busca a carta pelo critério de busca.     
+P4. O sistema exibe as cartas e os donos das cartas relacionados com a pesquisa.     
+P5. O caso de uso se encerra.     
+
 ## Fluxos Alternativos    
 
-### A1     
-A1.1. 
+### A1 Contatar o dono da carta    
+A1.1. Após P4, o usuário solicita entrar em contato com o dono da carta.     
+A1.2      
+A1.3     
+A1.4      
+A1.5 O caso de uso se encerra.    
