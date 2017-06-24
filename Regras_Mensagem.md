@@ -6,7 +6,7 @@
 Apenas o administrador poderá ter acesso a página de gerenciar as cartas do sistema.     
 
 ### RNG002 - Buscar uma carta     
-O administrador informará o nome da carta como critério de busca.     
+O usuário informará o nome da carta como critério de busca.     
 
 ### RNG003 - Busca retorna nenhuma carta     
 Se não tiver nenhuma carta relacionada ao critério de busca, então o sistema retorna nenhum dado na lista.     
