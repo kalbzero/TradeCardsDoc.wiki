@@ -18,8 +18,7 @@ P5. O caso de uso se encerra.
 ## Fluxos Alternativos    
 
 ### A1 Contatar o dono da carta    
-A1.1. Após P4, o usuário solicita entrar em contato com o dono da carta.     
-A1.2      
-A1.3     
-A1.4      
-A1.5 O caso de uso se encerra.    
+A1.1.Após P4, o usuário solicita entrar em contato com o dono da carta.     
+A1.2 O sistema exibe a página de perfil do dono da carta.    
+A1.3 O usuário entra em contato com o dono da carta através das informações exibidas no perfil.   
+A1.4 O caso de uso se encerra.    
