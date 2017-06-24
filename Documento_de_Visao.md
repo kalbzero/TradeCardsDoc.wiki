@@ -7,7 +7,7 @@ O propósito deste documento é coletar, analisar e definir as necessidades de a
 * O problema de efetuar a troca de cartas colecionáveis entre usuários.     
 * Afeta a todos os colecionadores de cartas que vivem no Brasil.     
 * O seu impacto é a dificuldade de usuários que moram nas regiões do interior dos estados brasileiros, de que possam realizar a troca de cartas com outros jogadores.       
-* Uma solução seria o desenvolvimento de um sistema web, onde eles pudessem cadastrar as suas cartas, e entrarem em contato com outros jogadores que tenham as cartas que eles querem, para efetuar a troca.     
+* A solução proposta é o desenvolvimento de um sistema web, onde eles possam cadastrar as suas cartas, e entrar em contato com outros jogadores para efetuar a troca.     
 
 ## 3. Definição das partes interessadas     
 ### Cliente     
@@ -34,7 +34,7 @@ Desativar conta de usuários que não respeitam as regras do sistema.
 * Para os jogadores de MTG que necessitam realizar a troca de cartas entre outros jogadores.
 * O TradeCards     
 * É um sistema web para os jogadores de MTG realizarem a troca de cartas.     
-* Ao contrário do [PucaTrade](https://pucatrade.com/invite/gift/93472) que possui foco financeiro, estabelecendo um valor para cada carta, não oferecendo outros meios de troca aos usuários.     
+* Oferece um contraponto ao site [PucaTrade](https://pucatrade.com/invite/gift/93472), cujo qual possui um foco mais financeiro, estabelecendo um valor para cada carta, não oferecendo outros meios de troca aos usuários.     
 * O produto se destaca por dar essa liberdade de troca aos usuários, deixando os usuários estabelecerem o meio de como acontece a negociação.     
 
 ## 5. Necessidades e Funcionalidades do Produto     
@@ -62,8 +62,8 @@ Desativar conta de usuários que não respeitam as regras do sistema.
 ### 5.3. Gerenciar Lista de Cartas    
 * **Benefício**: Importante.     
 * **Funcionalidades**:     
-     * Adicionar Carta a lista  
-       * Usuário acresenta a carta a sua lista.     
+     * Adicionar Carta na lista  
+       * Usuário acrescenta a carta a sua lista.     
        * **Ator**: Usuário           
      * Remover Carta da lista  
        * Usuário remove a carta da sua lista.     
@@ -72,7 +72,7 @@ Desativar conta de usuários que não respeitam as regras do sistema.
 ### 5.4. Negociar Cartas    
 * **Benefício**: Crítico.     
 * **Funcionalidades**:     
-     * Adicionar Carta a lista  
+     * Buscar Carta  
        * Usuário busca uma carta para negociar com outro usuário.     
        * **Ator**: Usuário            
 
@@ -83,13 +83,13 @@ Desativar conta de usuários que não respeitam as regras do sistema.
        * Administrador gera relatórios do sistema.     
        * **Ator**: Administrador.            
      * Gerar Relatório em PDF  
-       * Administrador gera relatórios do sistema.     
+       * Administrador gera relatórios no formato PDF do sistema.     
        * **Ator**: Administrador.            
 
 ### 5.6. Desativar Conta de Usuário    
 * **Benefício**: Crítico.     
 * **Funcionalidades**:     
-     * Desativar Conta de Usuário  
+     * Desativar Conta do Usuário  
        * Administrador busca por um usuário e desativa a conta do mesmo.     
        * **Ator**: Administrador.            
 
