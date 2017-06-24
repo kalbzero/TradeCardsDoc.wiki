@@ -3,7 +3,7 @@
 ## 1. Regras de Negócio     
 
 ### RNG001 - Gerenciar cartas     
-Apenas o administrador poderá ter acesso a página de gerenciar as cartas do sistema.     
+As opções para gerenciar cartas são buscar(listar) carta, editar, deletar e criar uma carta.     
 
 ### RNG002 - Buscar uma carta     
 O usuário informará o nome da carta como critério de busca.     
