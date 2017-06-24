@@ -35,6 +35,11 @@ O sistema verifica se os dados informados da carta já existem em outra carta no
 ### RNG011 - Informações das cartas negociáveis     
 O sistema irá exibir o nome do dono da carta, assim como as informações da carta: nome, edição, foil e alterada.     
 
+### RNG012 - Acessar Perfil do Dono da Carta
+O usuário irá clicar no nome do dono da carta, que aparece na lista, para visualizar o perfil do dono da carta.     
+
+### RNG013 - Perfil do usuário     
+Quando um usuário acessar o perfil de outro usuário, irá aparecer as informações pessoais, a _HaveList_ e a _WantList_.     
 
 ## 2. Mensagens     
 
