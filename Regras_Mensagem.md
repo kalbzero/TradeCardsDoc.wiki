@@ -66,3 +66,9 @@ Os dados estão corretos? Tem certeza que quer adicionar essa carta?. (**Alerta*
 
 ### MSG008:     
 Os campos nome e edição não podem ficar em branco. (**Notificação**)     
+
+### MSG009:     
+O site TradeCards não se responsabiliza pelas trocas entre os usuários. (**Notificação**)    
+
+### MSG010:     
+Tenha cautela ao fazer a troca por correspondência ou em um local de encontro. (**Notificação**)    
