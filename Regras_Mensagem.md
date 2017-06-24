@@ -32,6 +32,10 @@ O sistema irá requirir uma confirmação se os dados estão corretos ao adminis
 ### RNG010 - Verificar se a carta existe no sistema ([MSG005](https://github.com/kalbzero/TradeCardsDoc/wiki/Regras_Mensagem#msg005))    
 O sistema verifica se os dados informados da carta já existem em outra carta no sistema, se existir retorna uma mensagem informando o administrador da duplicidade.     
 
+### RNG011 - Informações das cartas negociáveis     
+O sistema irá exibir o nome do dono da carta, assim como as informações da carta: nome, edição, foil e alterada.     
+
+
 ## 2. Mensagens     
 
 ### MSG001:
